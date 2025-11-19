@@ -1,0 +1,164 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== LAYOUT ===== */
+body {
+  display: flex;
+  font-family: "Georgia", serif;
+  background: #f7f9fc;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 260px;
+  background: #1f2d3a;
+  color: #ffffff;
+  padding: 25px;
+  height: 100vh;
+  position: fixed;
+  overflow-y: auto;
+}
+
+.sidebar-title {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #4fa3c4;
+  padding-bottom: 5px;
+}
+
+.sidebar details summary {
+  color: #a3d5f2;
+  cursor: pointer;
+  padding: 6px 0;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-left: 10px;
+  margin-top: 8px;
+}
+
+.sidebar li {
+  margin: 8px 0;
+}
+
+.sidebar a {
+  color: #e6f3fb;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.sidebar a:hover {
+  color: #4fa3c4;
+}
+
+/* ===== CONTENIDO ===== */
+.content {
+  margin-left: 280px;
+  padding: 40px;
+  max-width: 900px;
+}
+
+/* ===== ENCABEZADO ===== */
+.header h1 {
+  font-size: 2.3rem;
+  color: #1c3a4f;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #5d6d7e;
+  margin-bottom: 25px;
+}
+
+/* ===== ARTÍCULOS ===== */
+.article {
+  background: #ffffff;
+  padding: 25px;
+  border-left: 6px solid #4fa3c4;
+  border-radius: 6px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.article h2 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #1f3b53;
+}
+
+.article h3 {
+  margin-top: 18px;
+  margin-bottom: 10px;
+  color: #23455c;
+  font-size: 1.2rem;
+}
+
+/*===== ELEMENTOS ACADÉMICOS =====*/
+.theorem, .definition {
+  background: #eef6fb;
+  border-left: 4px solid #4fa3c4;
+  padding: 12px;
+  margin: 15px 0;
+  font-style: italic;
+}
+
+.math {
+  font-family: "Times New Roman", serif;
+  font-style: italic;
+}
+
+/* ===== EJERCICIOS ===== */
+.exercise summary {
+  cursor: pointer;
+  background: #edf2f7;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.exercise[open] summary {
+  background: #dce6ef;
+}
+
+.exercise p {
+  background: #f8fafc;
+  padding: 10px;
+  border-left: 4px solid #4fa3c4;
+  margin-top: 8px;
+  border-radius: 5px;
+}
+
+/* ===== STEPS ===== */
+.steps {
+  margin: 12px 0 12px 20px;
+}
+
+.steps li {
+  margin: 6px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  body {
+    flex-direction: column;
+  }
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  .content {
+    margin-left: 0;
+  }
+}

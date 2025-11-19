@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geometría Analítica — Vectores en el Espacio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========== SIDEBAR ACADÉMICO ========== -->
+  <aside class="sidebar">
+    <h2 class="sidebar-title">Contenido</h2>
+
+    <details open>
+      <summary>Unidad I</summary>
+      <ul>
+        <li><a href="#definicion">1. Definición</a></li>
+        <li><a href="#algebra">2. Álgebra Vectorial</a></li>
+        <li><a href="#producto">3. Productos</a></li>
+        <li><a href="#recta">4. Recta</a></li>
+        <li><a href="#plano">5. Plano</a></li>
+        <li><a href="#aplicaciones">6. Aplicaciones</a></li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Unidad II</summary>
+      <ul>
+        <li><a href="#curvas">Curvas Planas</a></li>
+        <li><a href="#parametricas">Ecuaciones Paramétricas</a></li>
+        <li><a href="#polares">Coordenadas Polares</a></li>
+      </ul>
+    </details>
+  </aside>
+
+  <!-- ========== CONTENIDO ========== -->
+  <main class="content">
+
+    <header class="header">
+      <h1>Vectores en el Espacio</h1>
+      <p class="subtitle">
+        Apuntes académicos — teoría, ejemplos y ejercicios resueltos paso a paso.
+      </p>
+    </header>
+
+    <!-- ========== 1. DEFINICIÓN ========== -->
+    <section id="definicion" class="article">
+      <h2>1. Definición de Vector</h2>
+
+      <p>
+        Un <strong>vector</strong> es una entidad matemática que posee <em>magnitud</em>,
+        <em>dirección</em> y <em>sentido</em>. Se emplea para modelar fuerzas, desplazamientos,
+        velocidad y otras magnitudes físicas.
+      </p>
+
+      <blockquote class="theorem">
+        <strong>Notación:</strong>  
+        Un vector en el espacio se representa como  
+        <span class="math">v = (x, y, z)</span>.
+      </blockquote>
+
+      <h3>Ejemplo resuelto</h3>
+      <p><strong>Problema:</strong> Hallar el módulo de v = (2, −1, 3).</p>
+      <ol class="steps">
+        <li>|v| = √(2² + (−1)² + 3²)</li>
+        <li>|v| = √(4 + 1 + 9) = √14</li>
+      </ol>
+
+      <h3>Ejercicio</h3>
+      <p>Calcular el módulo del vector w = (4, −2, 1).</p>
+
+      <details class="exercise">
+        <summary>Mostrar solución</summary>
+        <p>|w| = √(4² + (−2)² + 1²) = √21</p>
+      </details>
+    </section>
+
+    <!-- ========== 2. ÁLGEBRA VECTORIAL ========== -->
+    <section id="algebra" class="article">
+      <h2>2. Álgebra Vectorial</h2>
+
+      <p>
+        La álgebra vectorial abarca operaciones fundamentales como suma, resta y multiplicación por escalar.
+      </p>
+
+      <ul>
+        <li><strong>Suma:</strong> u + v = (u₁+v₁, u₂+v₂, u₃+v₃)</li>
+        <li><strong>Resta:</strong> u − v = (u₁−v₁, u₂−v₂, u₃−v₃)</li>
+        <li><strong>Escalar:</strong> k·v = (kv₁, kv₂, kv₃)</li>
+      </ul>
+
+      <h3>Ejemplo resuelto</h3>
+      <p>u = (1,2,3), v = (−1,4,0). Calcular u + v.</p>
+      <p><strong>Solución:</strong> (0, 6, 3)</p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>
+          u = (3, −1, 2), v = (1, 5, −2)  
+          u − v = (2, −6, 4)
+        </p>
+      </details>
+    </section>
+
+    <!-- ========== 3. PRODUCTOS ========== -->
+    <section id="producto" class="article">
+      <h2>3. Producto Escalar y Vectorial</h2>
+
+      <blockquote class="definition">
+        <strong>Producto escalar:</strong>  
+        u·v = u₁v₁ + u₂v₂ + u₃v₃  
+        Determina ángulos y proyecciones.
+      </blockquote>
+
+      <blockquote class="definition">
+        <strong>Producto vectorial:</strong>  
+        u×v produce un vector perpendicular a ambos.
+      </blockquote>
+
+      <h3>Ejemplo resuelto</h3>
+      <p><strong>Problema:</strong> u = (1,2,0), v = (2,0,1). Hallar u×v.</p>
+      <p><strong>Solución:</strong> (2, −1, −4)</p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>u·v = 3 → ángulo agudo.</p>
+      </details>
+    </section>
+
+    <!-- ========== 4. RECTA ========== -->
+    <section id="recta" class="article">
+      <h2>4. Ecuación de la Recta</h2>
+
+      <p>
+        Una recta en el espacio se representa mediante:  
+        <span class="math">r(t) = P₀ + t·v</span>
+      </p>
+
+      <h3>Ejemplo resuelto</h3>
+      <p>P₀=(1,2,3), v=(2,−1,4)</p>
+      <p>Recta: (x,y,z) = (1+2t, 2−t, 3+4t)</p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>x=3t, y=1+2t, z=−2+t</p>
+      </details>
+    </section>
+
+    <!-- ========== 5. PLANO ========== -->
+    <section id="plano" class="article">
+      <h2>5. Ecuación del Plano</h2>
+
+      <p>
+        Un plano con normal n = (A, B, C) y punto P₀ cumple:  
+        <span class="math">A(x−x₀) + B(y−y₀) + C(z−z₀) = 0</span>
+      </p>
+
+      <h3>Ejemplo</h3>
+      <p>P₀=(1,0,0), n=(1,2,3)</p>
+      <p>Plano: (x−1) + 2y + 3z = 0</p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>Plano final: 2x − y + z = 0</p>
+      </details>
+    </section>
+
+    <!-- ========== 6. APLICACIONES ========== -->
+    <section id="aplicaciones" class="article">
+      <h2>6. Aplicaciones</h2>
+
+      <p>Los vectores se utilizan en física, computación, ingeniería y geometría.</p>
+
+      <h3>Ejemplo</h3>
+      <p>Trabajo = F · d</p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>6 J</p>
+      </details>
+    </section>
+
+    <!-- ========== UNIDAD II ========== -->
+
+    <section id="curvas" class="article">
+      <h2>Curvas Planas</h2>
+      <p>Una curva en el plano puede expresarse de forma explícita, implícita o paramétrica.</p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>Resultado: (−1, −1)</p>
+      </details>
+    </section>
+
+    <section id="parametricas" class="article">
+      <h2>Ecuaciones Paramétricas</h2>
+      <p>x = f(t), y = g(t)</p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>(9, −6)</p>
+      </details>
+    </section>
+
+    <section id="polares" class="article">
+      <h2>Coordenadas Polares</h2>
+      <p>
+        (r, θ) → (x, y) con  
+        x = r cosθ,  
+        y = r sinθ.
+      </p>
+
+      <details class="exercise">
+        <summary>Ejercicio — ver solución</summary>
+        <p>(2√2, 2√2)</p>
+      </details>
+    </section>
+
+  </main>
+
+</body>
+</html>
